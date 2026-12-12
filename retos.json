@@ -1,0 +1,32 @@
+
+[
+  {
+    "id": 1,
+    "titulo": "Salir a correr",
+    "descripcion": "Corre durante 30 minutos",
+    "categoria": "Fitness",
+    "puntos": 43
+  },
+  {
+    "id": 2,
+    "titulo": "Ve al cine",
+    "descripcion": "Disfruta una película",
+    "categoria": "Social",
+    "puntos": 35
+  },
+  {
+    "id": 3,
+    "titulo": "Día de playa",
+    "descripcion": "Disfruta un día de playa",
+    "categoria": "Social",
+    "puntos": 30
+  },
+  {
+    "id": 4,
+    "titulo": "Reto aventura",
+    "descripcion": "Realiza una nueva actividad",
+    "categoria": "Aventura",
+    "puntos": 50
+  }
+]
+
